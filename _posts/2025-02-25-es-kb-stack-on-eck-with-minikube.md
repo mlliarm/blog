@@ -5,10 +5,6 @@ gist: https://gist.github.com/mlliarm/e305d744bc116d45a75d5ef5c9d72a87
 ---
 
 {% raw %}
-### Michail Liarmakopoulos 
-#### Elastic Support Engineer
-#### March 2025
-
 ## Contents
 
 - `0.` Motivation
@@ -52,9 +48,9 @@ Upgrade OS packages:
 sudo apt update && sudo apt upgrade -y
 ```
 
-Install Docker engine in \<\<YOUR_OS\>\>: https://docs.docker.com/engine/install/
+Install Docker engine based on your OS as per <https://docs.docker.com/engine/install/>.
 
-Install Docker engine in Debian (our example): https://docs.docker.com/engine/install/debian/#install-using-the-repository
+Install Docker engine in Debian (our example): <https://docs.docker.com/engine/install/debian/#install-using-the-repository>
 
 a) Setup apt repository
 
@@ -209,7 +205,7 @@ should return something like:
 
 ## 4. ECK
 
-From: https://www.elastic.co/guide/en/cloud-on-k8s/current/k8s-deploy-eck.html
+From: <https://www.elastic.co/guide/en/cloud-on-k8s/current/k8s-deploy-eck.html>
 
 Apply CRDs:
 
@@ -1310,7 +1306,7 @@ curl -u "elastic:$PASSWORD" -k -XGET "https://localhost:5601/api/status" | jq
   
 </details>
 
-Login to Kibana by going to https://localhost:5601 in your browser (**for LOCAL installations !**):
+Login to Kibana by going to <https://localhost:5601> in your browser (**for LOCAL installations !**):
 
 - Username: elastic
 - Password: the one from `$PASSWORD`
@@ -1331,12 +1327,12 @@ Simply delete the GCE VM from the GCP Cloud Console UI
 
 ## 10. References
 
-- https://docs.docker.com/engine/install/
-- https://docs.docker.com/engine/install/debian/#install-using-the-repository
-- https://docs.docker.com/engine/install/linux-postinstall/
-- https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fbinary+download
-- https://github.com/derailed/k9s
-- https://brew.sh/
-- https://www.elastic.co/guide/en/cloud-on-k8s/current/k8s-deploy-eck.html
-- https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections
+- <https://docs.docker.com/engine/install/>
+- <https://docs.docker.com/engine/install/debian/#install-using-the-repository>
+- <https://docs.docker.com/engine/install/linux-postinstall/>
+- <https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fbinary+download>
+- <https://github.com/derailed/k9s>
+- <https://brew.sh/>
+- <https://www.elastic.co/guide/en/cloud-on-k8s/current/k8s-deploy-eck.html>
+- <https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections>
 {% endraw %}
