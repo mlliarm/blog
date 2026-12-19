@@ -14,7 +14,7 @@ gist: https://gist.github.com/mlliarm/e305d744bc116d45a75d5ef5c9d72a87
 5. [ECK](#eck)
 6. [ES-KB stack](#es-kb-stack)
 7. [Interact with Elasticsearch](#interact-with-elasticsearch)
-8. [Interract with Kibana](#interact-with-kibana)
+8. [Interact with Kibana](#interact-with-kibana)
 9. [Shutdown minikube cluster](#shutdown-minikube-cluster)
 10. [Cleanup GCE VM (optional)](#cleanup-gce-vm)
 11. [References](#references)
@@ -314,7 +314,7 @@ Enable trial mode to access all features of Elasticsearch
 curl -u "elastic:$PASSWORD" -k -XPOST "https://localhost:9200/_license/start_trial?acknowledge=true"
 ```
 
-## [8. Interract with Kibana](#contents) {#interact-with-kibana}
+## [8. Interact with Kibana](#contents) {#interact-with-kibana}
 
 Get the Kibana pod name
 
