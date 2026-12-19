@@ -5,31 +5,31 @@ gist: https://gist.github.com/mlliarm/e305d744bc116d45a75d5ef5c9d72a87
 ---
 
 {% raw %}
-## Contents
+## Contents {#contents}
 
-- `0.` Motivation
-- `1.` GCE VM (optional)
-- `2.` Docker
-- `3.` Minikube
-- `4.` ECK
-- `5.` ES-KB stack
-- `6.` Interact with Elasticsearch
-- `7.` Interract with Kibana
-- `8.` Shutdown minikube cluster
-- `9.` Cleanup GCE VM (optional)
-- `10.` References
+- `1.` [Motivation](#motivation)
+- `2.` [GCE VM (optional)](#gce-vm)
+- `3.` [Docker](#docker)
+- `4.` [Minikube](#minikube)
+- `5.` [ECK](#eck)
+- `6.` [ES-KB stack](#es-kb-stack)
+- `7.` [Interact with Elasticsearch](#interact-with-elasticsearch)
+- `8.` [Interract with Kibana](#interact-with-kibana)
+- `9.` [Shutdown minikube cluster](#shutdown-minikube-cluster)
+- `10.` [Cleanup GCE VM (optional)](#cleanup-gce-vm)
+- `11.` [References](#references)
 
-## 0. Motivation
+## [1. Motivation](#contents) {#motivation}
 
 - It's faster setting up an ECK + ES-KB stack for troubleshooting ES/KB issues than creating an ECH deployment
 - Once you've set it up, you keep it, and the second time you need to use it for troubleshooting takes even less time
 - Saving costs from creating an ECH deployment
 
-## 1. GCE VM
+## [2. GCE VM](#contents) {#gce-vm}
 
 As I want to show how to use it locally with Minikube, we won't use a GKE cluster but instead we'll install Minikube in a GCE instance able to handle an ES and a KB pod.
 
-The process for installing it in your local pc is the same steps from `2` till `8`. 
+The process for installing it in your local pc is the same steps from `3` till `9`. 
 
 Using a GCE VM because I want to set it up in a fresh system.
 
@@ -38,7 +38,7 @@ Using a GCE VM because I want to set it up in a fresh system.
 - OS: Debian 12
 - Disk size: 30 GB
 
-## 2. Docker
+## [3. Docker](#contents) {#docker}
 
 **Note**: users that have already Docker (or Docker Desktop) installed, skip this section straight to installing Minikube.
 
@@ -88,7 +88,7 @@ d) Test docker by creating a container:
 docker run hello-world
 ```
 
-## 3. Minikube
+## [4. Minikube](#contents) {#minikube}
 
 [Download](https://minikube.sigs.k8s.io/docs/start/?arch=%2Flinux%2Fx86-64%2Fstable%2Fbinary+download) and install Minikube as an APT package:
 
@@ -203,7 +203,7 @@ should return something like:
 ![image](https://gist.github.com/user-attachments/assets/be5d14e0-9175-4f75-bb2f-a4d6c281668f)
 
 
-## 4. ECK
+## [5. ECK](#contents) {#eck}
 
 From: <https://www.elastic.co/guide/en/cloud-on-k8s/current/k8s-deploy-eck.html>
 
@@ -219,7 +219,7 @@ Apply Elastic operator:
 k apply -f https://download.elastic.co/downloads/eck/2.16.1/operator.yaml
 ```
 
-## 5. ES-KB stack
+## [6. ES-KB stack](#contents) {#es-kb-stack}
 
 Copy paste the following into `es-kb-8173.yaml`:
 
@@ -257,7 +257,7 @@ After ~5 mins you should see something like in k9s:
 ![image](https://gist.github.com/user-attachments/assets/7fa2281f-a5af-47f3-a2a3-56c496765244)
 
 
-## 6. Interact with Elasticsearch
+## [7. Interact with Elasticsearch](#contents) {#interact-with-elasticsearch}
 
 Get secrets
 
@@ -314,7 +314,7 @@ Enable trial mode to access all features of Elasticsearch
 curl -u "elastic:$PASSWORD" -k -XPOST "https://localhost:9200/_license/start_trial?acknowledge=true"
 ```
 
-## 7. Interract with Kibana
+## [8. Interract with Kibana](#contents) {#interact-with-kibana}
 
 Get the Kibana pod name
 
@@ -1313,7 +1313,7 @@ Login to Kibana by going to <https://localhost:5601> in your browser (**for LOCA
 
 Do requests from Dev Tools
 
-## 8. Shutdown minikube cluster
+## [9. Shutdown minikube cluster](#contents) {#shutdown-minikube-cluster}
 
 ```bash
 minikube stop -p es-kb-8173
@@ -1321,11 +1321,11 @@ minikube stop -p es-kb-8173
 
 Congrats ! Now you have a working ECK + ES-KB stack on your local system ready for customer reproductions !
 
-## 9. Cleanup GCE VM
+## [10. Cleanup GCE VM](#contents) {#cleanup-gce-vm}
 
 Simply delete the GCE VM from the GCP Cloud Console UI
 
-## 10. References
+## [11. References](#contents) {#references}
 
 - <https://docs.docker.com/engine/install/>
 - <https://docs.docker.com/engine/install/debian/#install-using-the-repository>
