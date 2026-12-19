@@ -21,20 +21,22 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
-      <span class="icon-dark" aria-hidden="true">☾</span><span class="icon-light" aria-hidden="true">☀</span>
-    </button>
+    <div class="wrap site-header-inner">
+      <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+        <span class="icon-dark" aria-hidden="true">☾</span><span class="icon-light" aria-hidden="true">☀</span>
+      </button>
+    </div>
   </header>
 
-  <div class="layout">
+  <div class="wrap layout">
     <main class="content">
       {{ content }}
     </main>
     {% include archive.html %}
   </div>
 
-  <footer class="site-footer">
+  <footer class="wrap site-footer">
     <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
   </footer>
 
