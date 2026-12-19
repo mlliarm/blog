@@ -7,17 +7,17 @@ gist: https://gist.github.com/mlliarm/e305d744bc116d45a75d5ef5c9d72a87
 {% raw %}
 ## Contents {#contents}
 
-- `1.` [Motivation](#motivation)
-- `2.` [GCE VM (optional)](#gce-vm)
-- `3.` [Docker](#docker)
-- `4.` [Minikube](#minikube)
-- `5.` [ECK](#eck)
-- `6.` [ES-KB stack](#es-kb-stack)
-- `7.` [Interact with Elasticsearch](#interact-with-elasticsearch)
-- `8.` [Interract with Kibana](#interact-with-kibana)
-- `9.` [Shutdown minikube cluster](#shutdown-minikube-cluster)
-- `10.` [Cleanup GCE VM (optional)](#cleanup-gce-vm)
-- `11.` [References](#references)
+1. [Motivation](#motivation)
+2. [GCE VM (optional)](#gce-vm)
+3. [Docker](#docker)
+4. [Minikube](#minikube)
+5. [ECK](#eck)
+6. [ES-KB stack](#es-kb-stack)
+7. [Interact with Elasticsearch](#interact-with-elasticsearch)
+8. [Interract with Kibana](#interact-with-kibana)
+9. [Shutdown minikube cluster](#shutdown-minikube-cluster)
+10. [Cleanup GCE VM (optional)](#cleanup-gce-vm)
+11. [References](#references)
 
 ## [1. Motivation](#contents) {#motivation}
 
